@@ -1,6 +1,6 @@
 # Linux Server Hardening with Ansible
 
-> **Project contributors:** Jas Johal (@jasjohal200) and Earlier Contributor (@earlier-contributor). **Original repository:** [earlier-contributor/coding-clinic-problem-2-ansible-hardening](https://github.com/earlier-contributor/coding-clinic-problem-2-ansible-hardening).
+> **Contributors:** Jas Johal (@jasjohal200) and an earlier contributor whose personal identifiers are omitted by agreement. Earlier contributions remain in the project history.
 
 A small, reviewable Ansible role that applies a basic security baseline to
 Ubuntu/Debian and RHEL-family Linux hosts. It is the kind of repeatable,
